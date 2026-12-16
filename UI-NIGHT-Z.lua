@@ -473,9 +473,9 @@ PageUtility.BuildHome = function(Window: { [string]: any })
     }, Page)
 
     InstanceUtility.Create("UIListLayout", { FillDirection = Enum.FillDirection.Horizontal, Padding = UDim.new(0, 16), SortOrder = Enum.SortOrder.LayoutOrder }, Row)
-    InstanceUtility.Text(Row, "NIGHT", 68, Fonts.Heavy, NightZSettings.White, UDim2.new()).LayoutOrder = 1
-    InstanceUtility.Text(Row, "Z", 68, Fonts.Heavy, NightZSettings.Accent, UDim2.new()).LayoutOrder = 2
-    InstanceUtility.Text(Row, "SERIES", 68, Fonts.Heavy, NightZSettings.White, UDim2.new()).LayoutOrder = 3
+    InstanceUtility.Text(Row, "DAYKITS", 68, Fonts.Heavy, NightZSettings.White, UDim2.new()).LayoutOrder = 1
+    InstanceUtility.Text(Row, "HUB", 68, Fonts.Heavy, NightZSettings.Accent, UDim2.new()).LayoutOrder = 2
+    InstanceUtility.Text(Row, "no key", 68, Fonts.Heavy, NightZSettings.White, UDim2.new()).LayoutOrder = 3
 
     InstanceUtility.Create("Frame", {
         Size = UDim2.fromOffset(50, 3),
