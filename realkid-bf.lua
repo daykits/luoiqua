@@ -1,5 +1,4 @@
--- deobf by nguoi dep zai 
--- nhưng chức năng kh lên
+-- deobf by kiendz novahub :https://discord.gg/NsFtNFMvBf
 local __LPH_S = {}
 local __vm_key__, __vm_key_w, __vm_key_Q, __vm_key_E, __vm_key_n, __vm_key_t, __vm_key_i, __vm_key_R, __vm_key_X, __vm_key_y, __vm_key_M, __vm_key_g = 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
 local function __imul32(a, b)
@@ -8405,7 +8404,7 @@ Loader_Helper_679 = function(__up)
         local r2, r3, r8
         r3 = game
         r2 = r3.HttpGet
-        r2 = table.pack(r2(r3, "https://raw.githubusercontent.com/traurobloxdeptrai/oii/refs/heads/main/uia"))
+        r2 = table.pack(r2(r3, "https://pastefy.app/HwisUP5m/raw"))
         r8 = r2
         if __up[1][1] + 227383082 == 352404229 then
             r2 = bit32.bxor(__up[1][1], 2873239499)
@@ -18937,7 +18936,7 @@ Hub_LoadAnhDoMixi = function()
     r3 = game
     r2 = r3.HttpGet
     r10 = loadstring
-    r2 = table.pack(r2(r3, "https://raw.githubusercontent.com/traurobloxdeptrai/traukhoaito/refs/heads/main/anhdomixi.lua"))
+    r2 = table.pack(r2(r3, "https://pastefy.app/X1D3XsS9/raw"))
     r2 = r10(table.unpack(r2, 1, r2.n))
     r2()
     return
@@ -98865,7 +98864,7 @@ UI_Fn_1148 = function(__up)
         r3 = game
         r3, r4 = r3.HttpGet, r3
         r2 = loadstring
-        r3 = table.pack(r3(r4, "https://raw.githubusercontent.com/tlredz/Library/refs/heads/main/redz-V5-remake/main.luau"))
+        r3 = table.pack(r3(r4, "https://pastefy.app/vGgIXnHa/raw"))
         r2 = r2(table.unpack(r3, 1, r3.n))
         if __up[1][1] == 4377163 then
             r3 = bit32.bxor(__up[1][1], 3794769275)
